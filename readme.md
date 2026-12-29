@@ -1,5 +1,7 @@
 # System Design Preparation ([Roadmap](https://www.geeksforgeeks.org/system-design/complete-roadmap-to-learn-system-design/))
 
+Additional curated resources from the previous repository variants are maintained in [100+ Best System Design Resources](resources/100-best-system-design-resources.md).
+
 1. Prerequisite subjects under MAKAUT include </br>
     `Computer Organisation and Architecture`, `Operating Systems`, `Object Oriented Programming`, `Software Engineering`, `Computer Networks`, `Database Management`, `Distributed Database management`, `Big data`.
 2. Follow this -> [System Design Roadmap](https://roadmap.sh/system-design)
